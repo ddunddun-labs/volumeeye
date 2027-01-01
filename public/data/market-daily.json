@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "isSample": false,
-  "updatedAt": "2027-01-01T07:48:48.2426158+09:00",
+  "updatedAt": "2027-01-02T07:50:19.5664622+09:00",
   "metadata": {
     "unit": "KRW",
     "marketType": "spot",
@@ -49362,6 +49362,14 @@
       "upbit": 930451447987,
       "bithumb": 856723862653,
       "binance": 5714528884950
+    },
+    {
+      "date": "2026-12-31",
+      "kospi": null,
+      "kosdaq": null,
+      "upbit": 1298162972996,
+      "bithumb": 535859382088,
+      "binance": 6886084127339
     }
   ]
 }
